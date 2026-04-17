@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SafetyStick — Smart Multi-Functional Safety Device</title>
+  <meta name="description" content="A portable, multi-functional safety stick for farmers, forest rangers and trekkers. Five built-in defence modules. One device. Zero compromise." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#hero">
+        <span class="brand-mark"></span>
+        <span class="brand-name">Safety<em>Stick</em></span>
+      </a>
+      <nav class="nav-menu" id="navMenu">
+        <a href="#problem">Problem</a>
+        <a href="#solution">Solution</a>
+        <a href="#modules">Modules</a>
+        <a href="#specs">Specs</a>
+        <a href="#team">Team</a>
+      </nav>
+      <div class="nav-right">
+        <span class="nav-event">RIT Hackathon 2K26</span>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════ HERO ═══════════════ -->
+    <section id="hero" class="hero">
+      <div class="hero-bg">
+        <div class="hero-orb orb-1"></div>
+        <div class="hero-orb orb-2"></div>
+        <div class="hero-orb orb-3"></div>
+        <div class="hero-grid"></div>
+      </div>
+
+      <div class="hero-inner container">
+        <div class="hero-content">
+          <div class="hero-kicker" data-reveal>
+            <span class="kicker-dot"></span>
+            National Level Event &mdash; RIT Hackathon 2K26
+          </div>
+
+          <h1 class="hero-title" data-reveal data-delay="1">
+            One Stick.<br />
+            <span class="title-accent">Five Shields.</span><br />
+            <span class="title-gradient">Zero Compromise.</span>
+          </h1>
+
+          <p class="hero-body" data-reveal data-delay="2">
+            A portable, hardware-driven safety device engineered for farmers, forest rangers, and trekkers facing wildlife threats in rural environments. Five independent defence modules. One battery. Built to last.
+          </p>
+
+          <div class="hero-actions" data-reveal data-delay="3">
+            <a class="btn btn-primary" href="#modules">Explore Modules</a>
+            <a class="btn btn-outline" href="#specs">Technical Specs</a>
+          </div>
+
+          <div class="hero-metrics" data-reveal data-delay="4">
+            <div class="metric">
+              <span class="metric-val">5</span>
+              <span class="metric-lbl">Defence Modules</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <span class="metric-val">₹2.5K-₹3.5K</span>
+              <span class="metric-lbl">Target Price</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <span class="metric-val">IP65</span>
+              <span class="metric-lbl">Weather Sealed</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric">
+              <span class="metric-val">5 Yrs</span>
+              <span class="metric-lbl">Lifespan</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-reveal data-delay="2">
+          <div class="stick-card">
+            <div class="stick-card-header">
+              <span class="stick-status"><i class="status-dot"></i> All Systems Active</span>
+              <span class="stick-model">SSS-2K26</span>
+            </div>
+            <div class="stick-diagram">
+              <div class="stick-wrap">
+                <div class="stick-module mod-torch">
+                  <span class="mod-emoji">🔦</span>
+                  <div class="mod-line"></div>
+                  <div class="mod-info"><strong>Torch</strong><span>LED · 9V</span></div>
+                  <span class="mod-btn">B1</span>
+                </div>
+                <div class="stick-module mod-sound">
+                  <span class="mod-emoji">🔊</span>
+                  <div class="mod-line"></div>
+                  <div class="mod-info"><strong>Sound</strong><span>120 dB</span></div>
+                  <span class="mod-btn">B2</span>
+                </div>
+                <div class="stick-module mod-spray">
+                  <span class="mod-emoji">💧</span>
+                  <div class="mod-line"></div>
+                  <div class="mod-info"><strong>Spray</strong><span>500ml pump</span></div>
+                  <span class="mod-btn">B3</span>
+                </div>
+                <div class="stick-module mod-micro">
+                  <span class="mod-emoji">⚡</span>
+                  <div class="mod-line"></div>
+                  <div class="mod-info"><strong>Microcurrent</strong><span>50–100V</span></div>
+                  <span class="mod-btn">B4</span>
+                </div>
+                <div class="stick-module mod-vibration">
+                  <span class="mod-emoji">📳</span>
+                  <div class="mod-line"></div>
+                  <div class="mod-info"><strong>Vibration</strong><span>5m radius</span></div>
+                  <span class="mod-btn">B5</span>
+                </div>
+              </div>
+            </div>
+            <div class="stick-card-footer">
+              <div class="battery-indicator">
+                <span class="battery-label">Power</span>
+                <div class="battery-bar"><div class="battery-fill"></div></div>
+                <span class="battery-val">9V</span>
+              </div>
+              <span class="stick-tag">Sponsored by Bharat Forge</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint">
+        <span>Scroll to explore</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ PROBLEM ═══════════════ -->
+    <section id="problem" class="problem section-pad">
+      <div class="container">
+        <div class="section-label" data-reveal>The Problem</div>
+        <h2 class="section-title" data-reveal data-delay="1">
+          Farmers Risk Their Lives<br /><em>Every Single Night</em>
+        </h2>
+        <p class="section-sub" data-reveal data-delay="2">
+          Millions of farmers across rural India work in fields after dark with zero integrated protection against wildlife threats. Existing tools are fragmented, unreliable, or unaffordable.
+        </p>
+
+        <div class="problem-stats" data-reveal data-delay="2">
+          <div class="pstat">
+            <span class="pstat-num">500<sup>+</sup></span>
+            <span class="pstat-text">Farmers injured annually in Maharashtra from wildlife attacks</span>
+          </div>
+          <div class="pstat">
+            <span class="pstat-num">8hrs</span>
+            <span class="pstat-text">Average time in dark fields with no integrated safety tool</span>
+          </div>
+          <div class="pstat">
+            <span class="pstat-num">14Cr</span>
+            <span class="pstat-text">Farm households in India — a massively underserved market</span>
+          </div>
+        </div>
+
+        <div class="problem-grid" data-reveal data-delay="3">
+          <div class="prob-card">
+            <div class="prob-icon">🐍</div>
+            <h3>Invisible Ground Threats</h3>
+            <p>Farmers cannot see snakes or ground-level threats at night. No existing tool provides ground vibration to create a deterrent zone before contact occurs.</p>
+          </div>
+          <div class="prob-card">
+            <div class="prob-icon">🐗</div>
+            <h3>Wildlife Escalation</h3>
+            <p>Wild boars, leopards, and monkeys increasingly encroach into agricultural zones. A single tool that handles multiple species is essential but unavailable.</p>
+          </div>
+          <div class="prob-card">
+            <div class="prob-icon">🔧</div>
+            <h3>No Integrated Solution</h3>
+            <p>A torch is just a torch. A stick is just a stick. No single affordable device combines multiple deterrents designed specifically for rural field use.</p>
+          </div>
+          <div class="prob-card">
+            <div class="prob-icon">💸</div>
+            <h3>Price Barrier</h3>
+            <p>Commercial safety equipment is priced for urban professionals — often ₹10,000+. A farmer earning ₹8,000/month is priced completely out of the market.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ SOLUTION ═══════════════ -->
+    <section id="solution" class="solution section-pad">
+      <div class="container">
+        <div class="sol-layout">
+          <div class="sol-left">
+            <div class="section-label" data-reveal>Our Solution</div>
+            <h2 class="section-title" data-reveal data-delay="1">
+              Engineered for<br /><em>the Field</em>
+            </h2>
+            <p class="section-sub" data-reveal data-delay="2">
+              The Smart Multi-Functional Safety Stick integrates five independent defence modules into a single ergonomic device. Each module is controlled by a dedicated physical button — independent, instant, and foolproof.
+            </p>
+            <div class="sol-tags" data-reveal data-delay="3">
+              <span class="stag stag-amber">🔦 Torch</span>
+              <span class="stag stag-blue">🔊 Sound</span>
+              <span class="stag stag-teal">📳 Vibration</span>
+              <span class="stag stag-orange">💧 Spray</span>
+              <span class="stag stag-purple">⚡ Microcurrent</span>
+            </div>
+          </div>
+
+          <div class="sol-right">
+            <div class="sol-cards" data-reveal data-delay="2">
+              <div class="sol-card">
+                <span class="sol-card-val">₹2,500</span>
+                <span class="sol-card-lbl">Target production cost</span>
+              </div>
+              <div class="sol-card">
+                <span class="sol-card-val">IP65</span>
+                <span class="sol-card-lbl">Dust & water resistant</span>
+              </div>
+              <div class="sol-card">
+                <span class="sol-card-val">5 Yrs</span>
+                <span class="sol-card-lbl">Expected product lifespan</span>
+              </div>
+              <div class="sol-card">
+                <span class="sol-card-val">9V</span>
+                <span class="sol-card-lbl">Single battery powers all</span>
+              </div>
+              <div class="sol-card sol-card-wide">
+                <span class="sol-card-val">Patent Proposed</span>
+                <span class="sol-card-lbl">First-mover advantage in rural safety integration</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ MODULES ═══════════════ -->
+    <section id="modules" class="modules section-pad">
+      <div class="container">
+        <div class="section-label" data-reveal>Defence Modules</div>
+        <h2 class="section-title centered" data-reveal data-delay="1">
+          Every Threat Has<br /><em>a Response</em>
+        </h2>
+        <p class="section-sub centered" data-reveal data-delay="2">
+          Five independently operated systems, each activated by a single dedicated button. Use one or use all — your control, your call.
+        </p>
+
+        <div class="modules-list">
+
+          <!-- TORCH -->
+          <div class="mod-row" data-reveal>
+            <div class="mod-row-num">01</div>
+            <div class="mod-row-icon" style="--mc:#E8A020">🔦</div>
+            <div class="mod-row-content">
+              <div class="mod-row-head">
+                <h3>Torch Module</h3>
+                <span class="mod-tag" style="--mc:#E8A020">Button 1</span>
+              </div>
+              <p>High-intensity LED illumination engineered for night navigation and threat identification. Supports torch, strobe, and SOS signalling modes — all from a single button.</p>
+            </div>
+            <div class="mod-row-specs">
+              <div class="mspec"><span>Power</span><strong>9V Direct</strong></div>
+              <div class="mspec"><span>Beam</span><strong>750m – 1km</strong></div>
+              <div class="mspec"><span>Modes</span><strong>3 Modes</strong></div>
+              <div class="mspec"><span>Runtime</span><strong>6 hrs low</strong></div>
+            </div>
+          </div>
+
+          <!-- SOUND -->
+          <div class="mod-row" data-reveal data-delay="1">
+            <div class="mod-row-num">02</div>
+            <div class="mod-row-icon" style="--mc:#2A7FE8">🔊</div>
+            <div class="mod-row-content">
+              <div class="mod-row-head">
+                <h3>Sound Alarm</h3>
+                <span class="mod-tag" style="--mc:#2A7FE8">Button 2</span>
+              </div>
+              <p>Active piezoelectric buzzer that delivers a 120 dB alarm on button press. Startles wildlife instantly and alerts humans up to 200 metres away — no warm-up, no delay.</p>
+            </div>
+            <div class="mod-row-specs">
+              <div class="mspec"><span>Power</span><strong>9V Direct</strong></div>
+              <div class="mspec"><span>Output</span><strong>120 dB</strong></div>
+              <div class="mspec"><span>Range</span><strong>200m</strong></div>
+              <div class="mspec"><span>Type</span><strong>Active Buzzer</strong></div>
+            </div>
+          </div>
+
+          <!-- VIBRATION -->
+          <div class="mod-row" data-reveal data-delay="1">
+            <div class="mod-row-num">03</div>
+            <div class="mod-row-icon" style="--mc:#16A87A">📳</div>
+            <div class="mod-row-content">
+              <div class="mod-row-head">
+                <h3>Ground Vibration</h3>
+                <span class="mod-tag" style="--mc:#16A87A">Button 3</span>
+              </div>
+              <p>ERM motor mounted at the stick's base transmits 50–80 Hz pulses through the ground — the most effective passive snake deterrent, covering a 5-metre radius around the user.</p>
+            </div>
+            <div class="mod-row-specs">
+              <div class="mspec"><span>Motor</span><strong>12V ERM</strong></div>
+              <div class="mspec"><span>Frequency</span><strong>50–80 Hz</strong></div>
+              <div class="mspec"><span>Radius</span><strong>5 metres</strong></div>
+              <div class="mspec"><span>Trigger</span><strong>Tap / Button</strong></div>
+            </div>
+          </div>
+
+          <!-- SPRAY -->
+          <div class="mod-row" data-reveal data-delay="1">
+            <div class="mod-row-num">04</div>
+            <div class="mod-row-icon" style="--mc:#D95B1A">💧</div>
+            <div class="mod-row-content">
+              <div class="mod-row-head">
+                <h3>Spray System</h3>
+                <span class="mod-tag" style="--mc:#D95B1A">Button 4</span>
+              </div>
+              <p>Mini diaphragm pump drives deterrent fluid from a 200ml refillable tank through a precision nozzle. The 6–9V pump runs directly off the 9V battery — full power, zero complexity.</p>
+            </div>
+            <div class="mod-row-specs">
+              <div class="mspec"><span>Pump</span><strong>6–9V Direct</strong></div>
+              <div class="mspec"><span>Tank</span><strong>500ml</strong></div>
+              <div class="mspec"><span>Range</span><strong>3–5 metres</strong></div>
+              <div class="mspec"><span>Capacity</span><strong>60–80 sprays</strong></div>
+            </div>
+          </div>
+
+          <!-- MICROCURRENT -->
+          <div class="mod-row" data-reveal data-delay="1">
+            <div class="mod-row-num">05</div>
+            <div class="mod-row-icon" style="--mc:#8B3FD4">⚡</div>
+            <div class="mod-row-content">
+              <div class="mod-row-head">
+                <h3>Microcurrent Module</h3>
+                <span class="mod-tag" style="--mc:#8B3FD4">Button 5</span>
+              </div>
+              <p>DC-DC boost converter steps 9V up to 50–100V at under 1mA — a non-lethal contact deterrent that triggers a neuromuscular reflex. The last line of defence, when everything else has been used.</p>
+            </div>
+            <div class="mod-row-specs">
+              <div class="mspec"><span>Input</span><strong>9V Battery</strong></div>
+              <div class="mspec"><span>Output</span><strong>50–100V</strong></div>
+              <div class="mspec"><span>Current</span><strong>&lt;1mA</strong></div>
+              <div class="mspec"><span>Type</span><strong>Non-lethal</strong></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ SPECS ═══════════════ -->
+    <section id="specs" class="specs section-pad">
+      <div class="container">
+        <div class="section-label" data-reveal>Specifications</div>
+        <h2 class="section-title" data-reveal data-delay="1">
+          Built for the Field.<br /><em>Spec'd for Real Use.</em>
+        </h2>
+
+        <div class="specs-grid">
+          <div class="spec-panel" data-reveal>
+            <div class="spec-panel-head">Physical</div>
+            <ul class="spec-list">
+              <li><span>Length</span><strong>914 mm</strong></li>
+              <li><span>Outer Diameter</span><strong>35 mm</strong></li>
+              <li><span>Total Weight</span><strong>1.75 kg</strong></li>
+              <li><span>Housing</span><strong>Aluminium / PVC</strong></li>
+              <li><span>Ingress Protection</span><strong>IP65</strong></li>
+              <li><span>Drop Resistance</span><strong>1 metre</strong></li>
+            </ul>
+          </div>
+          <div class="spec-panel" data-reveal data-delay="1">
+            <div class="spec-panel-head">Power</div>
+            <ul class="spec-list">
+              <li><span>Prototype Battery</span><strong>9V</strong></li>
+              <li><span>Final Product</span><strong>11.1V 2600mAh</strong></li>
+              <li><span>Torch Runtime</span><strong>2 hrs high / 6 hrs low</strong></li>
+              <li><span>Recharge Time</span><strong>3 hrs via USB-C</strong></li>
+              <li><span>Battery Cycles</span><strong>500+ cycles</strong></li>
+              <li><span>Spray Per Tank</span><strong>60–80 sprays</strong></li>
+            </ul>
+          </div>
+          <div class="spec-panel" data-reveal data-delay="2">
+            <div class="spec-panel-head">Performance</div>
+            <ul class="spec-list">
+              <li><span>Torch Beam</span><strong>750m – 1km</strong></li>
+              <li><span>Sound Output</span><strong>120 dB @ 1m</strong></li>
+              <li><span>Sound Range</span><strong>200m terrain</strong></li>
+              <li><span>Vibration Radius</span><strong>5 metres</strong></li>
+              <li><span>Spray Range</span><strong>3–5 metres</strong></li>
+              <li><span>Microcurrent</span><strong>50–100V / &lt;1mA</strong></li>
+            </ul>
+          </div>
+          <div class="spec-panel" data-reveal data-delay="3">
+            <div class="spec-panel-head">Durability</div>
+            <ul class="spec-list">
+              <li><span>Operating Temp</span><strong>−20°C to 50°C</strong></li>
+              <li><span>Button Life</span><strong>100,000 presses</strong></li>
+              <li><span>Pump Life</span><strong>100,000 strokes</strong></li>
+              <li><span>Product Lifespan</span><strong>5 years</strong></li>
+              <li><span>Warranty</span><strong>2 years</strong></li>
+              <li><span>Standard</span><strong>MIL-STD-810G</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ TEAM ═══════════════ -->
+    <section id="team" class="team section-pad">
+      <div class="container">
+        <div class="section-label" data-reveal>The Team</div>
+        <h2 class="section-title centered" data-reveal data-delay="1">
+          Four Builders.<br /><em>One Mission.</em>
+        </h2>
+
+        <div class="team-grid">
+          <div class="team-card" data-reveal>
+            <div class="team-card-top" style="--tc:#E8A020">
+              <div class="team-avatar" style="--tc:#E8A020">TL</div>
+              <span class="team-role" style="color:#E8A020">Team Lead</span>
+            </div>
+            <h4 class="team-name">Dhairyashil Mali</h4>
+            <p class="team-desc">Hardware & circuit assembly · All module wiring · Judge presentations · Project coordination</p>
+          </div>
+          <div class="team-card" data-reveal data-delay="1">
+            <div class="team-card-top" style="--tc:#2A7FE8">
+              <div class="team-avatar" style="--tc:#2A7FE8">M2</div>
+              <span class="team-role" style="color:#2A7FE8">Build & Assemble</span>
+            </div>
+            <h4 class="team-name">Pratik More</h4>
+            <p class="team-desc">Physical prototype assembly · Module integration · Component testing · Wiring support</p>
+          </div>
+          <div class="team-card" data-reveal data-delay="2">
+            <div class="team-card-top" style="--tc:#16A87A">
+              <div class="team-avatar" style="--tc:#16A87A">M3</div>
+              <span class="team-role" style="color:#16A87A">Prototype</span>
+            </div>
+            <h4 class="team-name">Siddhesh Jadhav</h4>
+            <p class="team-desc">Stick body construction · Spray plumbing · Cable management · Demo preparation</p>
+          </div>
+          <div class="team-card" data-reveal data-delay="3">
+            <div class="team-card-top" style="--tc:#8B3FD4">
+              <div class="team-avatar" style="--tc:#8B3FD4">M4</div>
+              <span class="team-role" style="color:#8B3FD4">Documentation</span>
+            </div>
+            <h4 class="team-name">Shubhum Birajdar</h4>
+            <p class="team-desc">Presentation design · Demo script · Patent documentation · Market research</p>
+          </div>
+        </div>
+
+        <div class="college-bar" data-reveal>
+          <div class="college-info">
+            <span class="college-name">Rajarambapu Institute of Technology</span>
+            <span class="college-sub">Dept. of CSE (AI &amp; ML) &middot; Affiliated to Shivaji University, Kolhapur &middot; NAAC A+ Accredited</span>
+          </div>
+          <div class="college-divider"></div>
+          <div class="college-sponsor">
+            <span class="sponsor-lbl">Sponsored by</span>
+            <span class="sponsor-name">Bharat Forge</span>
+          </div>
+          <div class="college-divider"></div>
+          <div class="college-event">
+            <span class="event-badge">RIT Hackathon 2K26</span>
+            <span class="event-date">24 – 25 March 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="brand-mark small"></span>
+          <span class="footer-wordmark">Safety<em>Stick</em></span>
+        </div>
+        <p class="footer-copy">Smart Multi-Functional Safety Stick &middot; RIT Hackathon 2K26 &middot; &copy; 2026</p>
+        <div class="footer-tags">
+          <span>5 Modules</span>
+          <span>IP65</span>
+          <span>Patent Proposed</span>
+          <span>Bharat Forge</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
